@@ -1,0 +1,18 @@
+# Site settings
+title: Bilal Suleyman blog
+email: bilalsul@proton.me 
+description: "Musings of an Engineer."
+baseurl: ""
+url: "http://bilalsul.github.io"
+twitter_username: bilalsul13
+github_username:  bilalsul
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+highlighter: rouge
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
